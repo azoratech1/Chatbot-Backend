@@ -7,7 +7,7 @@ import { GoogleGenerativeAI } from "@google/generative-ai";
 import * as pdfjsLib from "pdfjs-dist/legacy/build/pdf.mjs";
 import fs from "fs";
 import Groq from "groq-sdk";
-const groq = new Groq({ apiKey: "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" });
+const groq = new Groq({ apiKey: "" });
 
 
 pdfjsLib.GlobalWorkerOptions.disableWorker = true;
